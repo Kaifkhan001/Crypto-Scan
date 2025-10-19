@@ -20,6 +20,7 @@ Supports **Ethereum (ETH), Solana (SOL), Bitcoin (BTC), and Polygon (POLY)**.
 
 ## Screenshots 📸
 
+![App Screenshot](assets/Home.png)  
 ![App Screenshot](assets/Second.png)  
 
 ---
